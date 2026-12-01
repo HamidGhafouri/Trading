@@ -1,8 +1,8 @@
 {
-"generated_utc": "2026-12-01T13:05:36Z",
+"generated_utc": "2026-12-01T13:15:33Z",
 "source": "yfinance (Yahoo Finance), adjusted daily bars",
 "market": {
-"vix": 20.68
+"vix": 20.59
 },
 "symbols": {
 "AAPL": {
@@ -22,7 +22,9 @@
 "ret_1m": 0.015359,
 "ret_12m": 0.279889,
 "ret_24m": 0.552355,
-"vol60": 0.222782
+"vol60": 0.222782,
+"next_earnings": "2027-01-28",
+"next_earnings_days": null
 },
 "ABBV": {
 "close": 291.100006,
@@ -34,14 +36,16 @@
 "sma5": 293.238007,
 "sma50": 281.430303,
 "sma100": 267.559342,
-"sma200": 241.824234,
+"sma200": 241.824233,
 "rsi2": 31.942836,
 "atr14": 7.072599,
 "high52": 302.980011,
 "ret_1m": 0.001066,
 "ret_12m": 0.31693,
 "ret_24m": 0.753577,
-"vol60": 0.218156
+"vol60": 0.218156,
+"next_earnings": "2027-02-03",
+"next_earnings_days": null
 },
 "ADBE": {
 "close": 226.429993,
@@ -60,7 +64,9 @@
 "ret_1m": -0.087417,
 "ret_12m": -0.28688,
 "ret_24m": -0.557883,
-"vol60": 0.400859
+"vol60": 0.400859,
+"next_earnings": "2026-12-09",
+"next_earnings_days": 6
 },
 "AMD": {
 "close": 427.779999,
@@ -79,7 +85,9 @@
 "ret_1m": -0.244765,
 "ret_12m": 0.996733,
 "ret_24m": 2.092013,
-"vol60": 0.925438
+"vol60": 0.925438,
+"next_earnings": "2027-02-02",
+"next_earnings_days": null
 },
 "AMZN": {
 "close": 258.73999,
@@ -98,7 +106,9 @@
 "ret_1m": 0.061323,
 "ret_12m": 0.12908,
 "ret_24m": 0.312601,
-"vol60": 0.356791
+"vol60": 0.356791,
+"next_earnings": "2027-02-04",
+"next_earnings_days": null
 },
 "AVGO": {
 "close": 324.299988,
@@ -110,14 +120,16 @@
 "sma5": 310.425989,
 "sma50": 339.186,
 "sma100": 359.12547,
-"sma200": 366.266873,
+"sma200": 366.266872,
 "rsi2": 85.61821,
 "atr14": 19.280542,
 "high52": 493.319509,
 "ret_1m": -0.06,
 "ret_12m": -0.17823,
 "ret_24m": 1.008863,
-"vol60": 0.582359
+"vol60": 0.582359,
+"next_earnings": "2026-12-09",
+"next_earnings_days": 6
 },
 "BAC": {
 "close": 48.639999,
@@ -136,7 +148,9 @@
 "ret_1m": -0.048885,
 "ret_12m": -0.062525,
 "ret_24m": 0.081827,
-"vol60": 0.250143
+"vol60": 0.250143,
+"next_earnings": "2027-01-15",
+"next_earnings_days": null
 },
 "CAT": {
 "close": 572.280029,
@@ -155,7 +169,9 @@
 "ret_1m": -0.11602,
 "ret_12m": 0.005955,
 "ret_24m": 0.473904,
-"vol60": 0.478447
+"vol60": 0.478447,
+"next_earnings": "2027-02-02",
+"next_earnings_days": null
 },
 "COST": {
 "close": 1079.72998,
@@ -165,16 +181,18 @@
 "bar_date": "2026-11-30",
 "bars": 751,
 "sma5": 1084.794019,
-"sma50": 979.85061,
-"sma100": 944.584357,
+"sma50": 979.850607,
+"sma100": 944.584359,
 "sma200": 952.851889,
 "rsi2": 30.766356,
-"atr14": 18.316166,
+"atr14": 18.316165,
 "high52": 1101.300049,
 "ret_1m": 0.116078,
 "ret_12m": 0.229394,
-"ret_24m": 0.164341,
-"vol60": 0.192516
+"ret_24m": 0.16434,
+"vol60": 0.192515,
+"next_earnings": "2026-12-10",
+"next_earnings_days": 7
 },
 "CRM": {
 "close": 193.559998,
@@ -193,7 +211,9 @@
 "ret_1m": -0.161715,
 "ret_12m": -0.144415,
 "ret_24m": -0.425813,
-"vol60": 0.394557
+"vol60": 0.394557,
+"next_earnings": "2026-12-02",
+"next_earnings_days": 1
 },
 "CVX": {
 "close": 211.990005,
@@ -211,8 +231,10 @@
 "high52": 234.532392,
 "ret_1m": -0.076513,
 "ret_12m": 0.469596,
-"ret_24m": 0.416018,
-"vol60": 0.244759
+"ret_24m": 0.416019,
+"vol60": 0.244759,
+"next_earnings": "2027-01-29",
+"next_earnings_days": null
 },
 "DIA": {
 "close": 507.429993,
@@ -223,11 +245,11 @@
 "bars": 751,
 "sma5": 502.367993,
 "sma50": 514.320676,
-"sma100": 520.29058,
+"sma100": 520.290577,
 "sma200": 505.009808,
 "rsi2": 87.337407,
 "atr14": 8.586355,
-"high52": 544.315341,
+"high52": 544.31528,
 "ret_1m": -0.028188,
 "ret_12m": 0.085235,
 "ret_24m": 0.180591,
@@ -262,14 +284,16 @@
 "sma5": 322.382007,
 "sma50": 314.876981,
 "sma100": 331.219138,
-"sma200": 323.763805,
+"sma200": 323.763802,
 "rsi2": 91.465538,
 "atr14": 10.42211,
 "high52": 388.249604,
 "ret_1m": 0.059575,
 "ret_12m": 0.12428,
 "ret_24m": 0.852316,
-"vol60": 0.33056
+"vol60": 0.33056,
+"next_earnings": "2027-01-21",
+"next_earnings_days": null
 },
 "GOOGL": {
 "close": 295.160004,
@@ -281,14 +305,16 @@
 "sma5": 280.873999,
 "sma50": 315.7058,
 "sma100": 330.552429,
-"sma200": 335.817996,
+"sma200": 335.817997,
 "rsi2": 90.641934,
 "atr14": 12.35395,
 "high52": 408.103767,
 "ret_1m": 0.039955,
 "ret_12m": -0.075082,
 "ret_24m": 0.804034,
-"vol60": 0.426118
+"vol60": 0.426118,
+"next_earnings": "2027-02-03",
+"next_earnings_days": null
 },
 "GS": {
 "close": 830.530029,
@@ -300,14 +326,16 @@
 "sma5": 814.814014,
 "sma50": 889.985001,
 "sma100": 961.30342,
-"sma200": 946.175663,
+"sma200": 946.175665,
 "rsi2": 81.636065,
 "atr14": 30.153929,
 "high52": 1148.365764,
 "ret_1m": -0.104772,
 "ret_12m": 0.037812,
 "ret_24m": 0.4336,
-"vol60": 0.341532
+"vol60": 0.341532,
+"next_earnings": "2027-01-19",
+"next_earnings_days": null
 },
 "HD": {
 "close": 355.290009,
@@ -326,7 +354,9 @@
 "ret_1m": 0.079974,
 "ret_12m": 0.027798,
 "ret_24m": -0.109493,
-"vol60": 0.299972
+"vol60": 0.299972,
+"next_earnings": "2027-02-23",
+"next_earnings_days": null
 },
 "IBIT": {
 "close": 32.919998,
@@ -357,7 +387,7 @@
 "sma5": 269.828003,
 "sma50": 276.716401,
 "sma100": 285.574844,
-"sma200": 278.858457,
+"sma200": 278.858458,
 "rsi2": 86.943935,
 "atr14": 5.615719,
 "high52": 304.385019,
@@ -375,7 +405,7 @@
 "bars": 751,
 "sma5": 273.115997,
 "sma50": 266.7255,
-"sma100": 263.94691,
+"sma100": 263.946911,
 "sma200": 249.145433,
 "rsi2": 25.774894,
 "atr14": 6.473785,
@@ -383,7 +413,9 @@
 "ret_1m": -0.010497,
 "ret_12m": 0.333066,
 "ret_24m": 0.852478,
-"vol60": 0.252503
+"vol60": 0.252503,
+"next_earnings": "2027-01-26",
+"next_earnings_days": null
 },
 "JPM": {
 "close": 322.309998,
@@ -402,7 +434,9 @@
 "ret_1m": -0.061907,
 "ret_12m": 0.067864,
 "ret_24m": 0.349716,
-"vol60": 0.228174
+"vol60": 0.228174,
+"next_earnings": "2027-01-14",
+"next_earnings_days": null
 },
 "KO": {
 "close": 95.940002,
@@ -421,7 +455,9 @@
 "ret_1m": 0.033613,
 "ret_12m": 0.351406,
 "ret_24m": 0.587183,
-"vol60": 0.178712
+"vol60": 0.178712,
+"next_earnings": "2027-02-09",
+"next_earnings_days": null
 },
 "LIN": {
 "close": 530.340027,
@@ -433,14 +469,16 @@
 "sma5": 524.278003,
 "sma50": 500.9282,
 "sma100": 494.679328,
-"sma200": 497.623477,
+"sma200": 497.623476,
 "rsi2": 72.328358,
 "atr14": 9.540347,
 "high52": 546.400624,
 "ret_1m": 0.05404,
 "ret_12m": 0.317809,
 "ret_24m": 0.197105,
-"vol60": 0.170128
+"vol60": 0.170128,
+"next_earnings": "2027-02-04",
+"next_earnings_days": null
 },
 "LLY": {
 "close": 1394.319946,
@@ -452,14 +490,16 @@
 "sma5": 1390.221973,
 "sma50": 1290.395303,
 "sma100": 1232.742661,
-"sma200": 1124.021578,
+"sma200": 1124.021576,
 "rsi2": 63.89172,
 "atr14": 40.719998,
 "high52": 1475.25,
 "ret_1m": 0.016242,
-"ret_12m": 0.270221,
+"ret_12m": 0.270222,
 "ret_24m": 0.889305,
-"vol60": 0.296684
+"vol60": 0.296684,
+"next_earnings": "2027-02-03",
+"next_earnings_days": null
 },
 "MA": {
 "close": 663.77002,
@@ -478,7 +518,9 @@
 "ret_1m": 0.044156,
 "ret_12m": 0.225913,
 "ret_24m": 0.289934,
-"vol60": 0.23035
+"vol60": 0.23035,
+"next_earnings": "2027-01-28",
+"next_earnings_days": null
 },
 "META": {
 "close": 633.469971,
@@ -490,14 +532,16 @@
 "sma5": 611.947998,
 "sma50": 670.704199,
 "sma100": 638.802117,
-"sma200": 626.594474,
+"sma200": 626.594473,
 "rsi2": 89.613909,
 "atr14": 25.067797,
 "high52": 779.820007,
 "ret_1m": 0.014331,
 "ret_12m": 0.00317,
 "ret_24m": 0.140354,
-"vol60": 0.485976
+"vol60": 0.485976,
+"next_earnings": "2027-01-27",
+"next_earnings_days": null
 },
 "MRK": {
 "close": 142.160004,
@@ -516,7 +560,9 @@
 "ret_1m": -0.028497,
 "ret_12m": 0.398589,
 "ret_24m": 0.530087,
-"vol60": 0.296974
+"vol60": 0.296974,
+"next_earnings": "2027-02-02",
+"next_earnings_days": null
 },
 "MSFT": {
 "close": 487.200012,
@@ -527,7 +573,7 @@
 "bars": 751,
 "sma5": 491.722003,
 "sma50": 518.453034,
-"sma100": 490.878762,
+"sma100": 490.878761,
 "sma200": 444.131479,
 "rsi2": 23.686835,
 "atr14": 16.031532,
@@ -535,7 +581,9 @@
 "ret_1m": -0.079222,
 "ret_12m": 0.011819,
 "ret_24m": 0.186719,
-"vol60": 0.278586
+"vol60": 0.278586,
+"next_earnings": "2027-01-27",
+"next_earnings_days": null
 },
 "MTUM": {
 "close": 65.059998,
@@ -566,14 +614,16 @@
 "sma5": 655.230005,
 "sma50": 882.300952,
 "sma100": 904.706022,
-"sma200": 778.869634,
+"sma200": 778.869638,
 "rsi2": 78.323407,
 "atr14": 66.873334,
 "high52": 1254.609544,
 "ret_1m": -0.260963,
 "ret_12m": 2.002016,
 "ret_24m": 5.762765,
-"vol60": 0.921506
+"vol60": 0.921506,
+"next_earnings": "2026-12-17",
+"next_earnings_days": 12
 },
 "NFLX": {
 "close": 61.580002,
@@ -592,7 +642,9 @@
 "ret_1m": -0.007574,
 "ret_12m": -0.419823,
 "ret_24m": -0.314093,
-"vol60": 0.35025
+"vol60": 0.35025,
+"next_earnings": "2027-01-19",
+"next_earnings_days": null
 },
 "NVDA": {
 "close": 152.550003,
@@ -611,7 +663,9 @@
 "ret_1m": -0.286015,
 "ret_12m": -0.151695,
 "ret_24m": 0.077558,
-"vol60": 0.767372
+"vol60": 0.767372,
+"next_earnings": "2027-02-24",
+"next_earnings_days": null
 },
 "ORCL": {
 "close": 110.440002,
@@ -630,7 +684,9 @@
 "ret_1m": -0.208656,
 "ret_12m": -0.453954,
 "ret_24m": -0.412186,
-"vol60": 0.689507
+"vol60": 0.689507,
+"next_earnings": "2026-12-14",
+"next_earnings_days": 9
 },
 "PEP": {
 "close": 142.190002,
@@ -649,7 +705,30 @@
 "ret_1m": 0.062785,
 "ret_12m": -0.000193,
 "ret_24m": -0.051414,
-"vol60": 0.236431
+"vol60": 0.236431,
+"next_earnings": "2027-02-02",
+"next_earnings_days": null
+},
+"PG": {
+"close": 172.960007,
+"open": 173.850006,
+"high": 174.039993,
+"low": 172.210007,
+"bar_date": "2026-11-30",
+"bars": 751,
+"sma5": 172.224002,
+"sma50": 158.914847,
+"sma100": 151.927386,
+"sma200": 148.866021,
+"rsi2": 75.001613,
+"atr14": 2.973026,
+"high52": 174.559998,
+"ret_1m": 0.077029,
+"ret_12m": 0.200541,
+"ret_24m": 0.03632,
+"vol60": 0.211084,
+"next_earnings": "2027-01-22",
+"next_earnings_days": null
 },
 "QQQ": {
 "close": 658.150024,
@@ -737,14 +816,16 @@
 "sma5": 688.032007,
 "sma50": 683.032802,
 "sma100": 636.759622,
-"sma200": 561.659406,
+"sma200": 561.659405,
 "rsi2": 61.051179,
 "atr14": 19.266645,
 "high52": 727.559998,
 "ret_1m": -0.030006,
 "ret_12m": 0.16362,
 "ret_24m": 0.349711,
-"vol60": 0.282717
+"vol60": 0.282717,
+"next_earnings": "2027-01-28",
+"next_earnings_days": null
 },
 "TSLA": {
 "close": 413.730011,
@@ -763,7 +844,9 @@
 "ret_1m": 0.025862,
 "ret_12m": -0.030123,
 "ret_24m": 0.173502,
-"vol60": 0.529336
+"vol60": 0.529336,
+"next_earnings": "2027-01-27",
+"next_earnings_days": null
 },
 "UNH": {
 "close": 355.130005,
@@ -782,7 +865,9 @@
 "ret_1m": -0.135747,
 "ret_12m": 0.105779,
 "ret_24m": -0.369585,
-"vol60": 0.365866
+"vol60": 0.365866,
+"next_earnings": "2027-01-12",
+"next_earnings_days": 30
 },
 "V": {
 "close": 428.75,
@@ -793,15 +878,17 @@
 "bars": 751,
 "sma5": 421.776001,
 "sma50": 399.093829,
-"sma100": 382.600913,
-"sma200": 350.352805,
+"sma100": 382.600912,
+"sma200": 350.352804,
 "rsi2": 84.533824,
 "atr14": 8.994856,
 "high52": 441.412931,
 "ret_1m": 0.046289,
 "ret_12m": 0.294595,
 "ret_24m": 0.404208,
-"vol60": 0.227097
+"vol60": 0.227097,
+"next_earnings": "2027-01-26",
+"next_earnings_days": null
 },
 "VTI": {
 "close": 361.079987,
@@ -839,7 +926,9 @@
 "ret_1m": 0.072412,
 "ret_12m": 0.201877,
 "ret_24m": 0.463991,
-"vol60": 0.231416
+"vol60": 0.231416,
+"next_earnings": "2027-02-18",
+"next_earnings_days": null
 },
 "XLB": {
 "close": 51.84,
@@ -875,7 +964,7 @@
 "atr14": 2.514738,
 "high52": 119.31732,
 "ret_1m": 0.079538,
-"ret_12m": -0.03361,
+"ret_12m": -0.033611,
 "ret_24m": 0.154909,
 "vol60": 0.230848
 },
@@ -889,7 +978,7 @@
 "sma5": 61.022,
 "sma50": 64.333,
 "sma100": 62.574057,
-"sma200": 59.430008,
+"sma200": 59.430007,
 "rsi2": 93.48695,
 "atr14": 1.451496,
 "high52": 70.150002,
@@ -1046,7 +1135,7 @@
 "atr14": 2.711605,
 "high52": 124.237642,
 "ret_1m": 0.035198,
-"ret_12m": 0.03215,
+"ret_12m": 0.032151,
 "ret_24m": 0.121654,
 "vol60": 0.231549
 },
@@ -1060,52 +1149,17 @@
 "sma5": 158.977997,
 "sma50": 167.889142,
 "sma100": 162.087896,
-"sma200": 155.164381,
+"sma200": 155.16438,
 "rsi2": 89.137312,
 "atr14": 3.836465,
 "high52": 187.31766,
 "ret_1m": -0.113321,
 "ret_12m": 0.444451,
 "ret_24m": 0.41115,
-"vol60": 0.269408
+"vol60": 0.269408,
+"next_earnings": "2027-01-29",
+"next_earnings_days": null
 }
 },
-"errors": [
-"PG: only 0 bars",
-"AAPL earnings: Too Many Requests. Rate limited. Try after a while.",
-"ABBV earnings: Too Many Requests. Rate limited. Try after a while.",
-"ADBE earnings: Too Many Requests. Rate limited. Try after a while.",
-"AMD earnings: Too Many Requests. Rate limited. Try after a while.",
-"AMZN earnings: Too Many Requests. Rate limited. Try after a while.",
-"AVGO earnings: Too Many Requests. Rate limited. Try after a while.",
-"BAC earnings: Too Many Requests. Rate limited. Try after a while.",
-"CAT earnings: Too Many Requests. Rate limited. Try after a while.",
-"COST earnings: Too Many Requests. Rate limited. Try after a while.",
-"CRM earnings: Too Many Requests. Rate limited. Try after a while.",
-"CVX earnings: Too Many Requests. Rate limited. Try after a while.",
-"GE earnings: Too Many Requests. Rate limited. Try after a while.",
-"GOOGL earnings: Too Many Requests. Rate limited. Try after a while.",
-"GS earnings: Too Many Requests. Rate limited. Try after a while.",
-"HD earnings: Too Many Requests. Rate limited. Try after a while.",
-"JNJ earnings: Too Many Requests. Rate limited. Try after a while.",
-"JPM earnings: Too Many Requests. Rate limited. Try after a while.",
-"KO earnings: Too Many Requests. Rate limited. Try after a while.",
-"LIN earnings: Too Many Requests. Rate limited. Try after a while.",
-"LLY earnings: Too Many Requests. Rate limited. Try after a while.",
-"MA earnings: Too Many Requests. Rate limited. Try after a while.",
-"META earnings: Too Many Requests. Rate limited. Try after a while.",
-"MRK earnings: Too Many Requests. Rate limited. Try after a while.",
-"MSFT earnings: Too Many Requests. Rate limited. Try after a while.",
-"MU earnings: Too Many Requests. Rate limited. Try after a while.",
-"NFLX earnings: Too Many Requests. Rate limited. Try after a while.",
-"NVDA earnings: Too Many Requests. Rate limited. Try after a while.",
-"ORCL earnings: Too Many Requests. Rate limited. Try after a while.",
-"PEP earnings: Too Many Requests. Rate limited. Try after a while.",
-"TMO earnings: Too Many Requests. Rate limited. Try after a while.",
-"TSLA earnings: Too Many Requests. Rate limited. Try after a while.",
-"UNH earnings: Too Many Requests. Rate limited. Try after a while.",
-"V earnings: Too Many Requests. Rate limited. Try after a while.",
-"WMT earnings: Too Many Requests. Rate limited. Try after a while.",
-"XOM earnings: Too Many Requests. Rate limited. Try after a while."
-]
+"errors": []
 }
